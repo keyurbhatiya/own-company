@@ -1,0 +1,10 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M123.3 43.6L256 198.8L388.7 43.6H498L307 256L498 468.4H388.7L256 313.2L123.3 468.4H14L205 256L14 43.6H123.3Z" fill="#F59E0B"/>
+    
+    <path d="M400 100 L340 170" stroke="white" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="400" cy="100" r="14" fill="white"/>
+    <circle cx="340" cy="170" r="14" fill="white"/>
+    
+    <path d="M180 412 L220 360" stroke="white" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="180" cy="412" r="14" fill="white"/>
+</svg>
